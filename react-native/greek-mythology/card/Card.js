@@ -12,7 +12,7 @@ function Card(props) {
   return (
           <View style={[styles.card, styles.border]}>
               <Text style = {styles.godHeading}>{props.god.name}</Text>
-              <Text>{props.god.desc}</Text>
+              <Text style={styles.godDesc}>{props.god.desc}</Text>
           </View>
       );
 }
@@ -35,6 +35,12 @@ const styles = StyleSheet.create({
     fontSize: 16,
     fontWeight: 'bold',
     paddingBottom: 6
+  },
+    godDesc:{
+    fontSize: 14,
+    lineHeight: 20,         
+    textAlign: "justify", 
+    color: "#333",         
   }
 })
 
